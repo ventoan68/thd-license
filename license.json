@@ -60,6 +60,11 @@
       "active": true,
       "device": "3b8173def713c169cefa6c40",
       "boundAt": "2026-12-02"
+    },
+    "a626dadd589d18dbe358649dec864ab422ca8be0db6add2570ccdc566fa15bd5": {
+      "name": "xehoi1",
+      "expires": "2027-12-02",
+      "active": true
     }
   }
 }
