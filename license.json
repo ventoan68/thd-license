@@ -29,6 +29,11 @@
       "name": "thu02",
       "expires": "2027-12-02",
       "active": true
+    },
+    "db7527e930d990708815c468d9de9b523cc54ff5b7f4d2d1e374ed826b3e0b9c": {
+      "name": "Mozilla 3.0",
+      "expires": "2027-12-02",
+      "active": true
     }
   }
 }
