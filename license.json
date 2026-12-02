@@ -44,6 +44,11 @@
       "name": "Thu 05",
       "expires": "2027-12-02",
       "active": true
+    },
+    "e23cf1009adf95929789f4a4e83b37b99241623eccb845085ef579f8340c5883": {
+      "name": "Thu 06",
+      "expires": "2027-12-02",
+      "active": true
     }
   }
 }
