@@ -45,7 +45,9 @@
     "b017a6addf2f2159b882eff4704addfbcb113f14c408abd1b762cfe7ec875df9": {
       "name": "Thu 05",
       "expires": "2027-12-02",
-      "active": true
+      "active": true,
+      "device": "cb1ee1f4580875b28af831e1",
+      "boundAt": "2026-12-03"
     },
     "e23cf1009adf95929789f4a4e83b37b99241623eccb845085ef579f8340c5883": {
       "name": "Thu 06",
