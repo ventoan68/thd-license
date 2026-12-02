@@ -57,7 +57,9 @@
     "c965d938b7367e0af2c0c0e67b8b0011f6601923d2768ad8c2026ee0ac1fe30c": {
       "name": "xehoi",
       "expires": "2027-12-02",
-      "active": true
+      "active": true,
+      "device": "3b8173def713c169cefa6c40",
+      "boundAt": "2026-12-02"
     }
   }
 }
